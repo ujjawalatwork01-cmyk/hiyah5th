@@ -1,0 +1,6 @@
+{
+  "name": "Heithvi's Magical 5th Birthday",
+  "description": "An interactive 9-slide fairytale birthday storybook celebrating Heithvi turning 5 with handcrafted animated characters, family photos, mini-games, and a custom birthday soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
